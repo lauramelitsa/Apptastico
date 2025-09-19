@@ -1,0 +1,787 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+}
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Open sans', sans-serif;
+  font-weight: 700;
+  color: #333;
+}
+
+.menu-superior {
+  background: #3c4650;
+  padding: 20px;
+  color: white;
+}
+
+.contenedor-menu {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.logo-principal img {
+  height: 40px;
+}
+
+.enlaces-principales a {
+  color: #bdc3c7;
+  margin-left: 25px;
+  text-decoration: none;
+  font-size: 14px;
+  position: relative;
+}
+
+.enlaces-principales a.enlace-destacado:hover {
+  background: #2c3e50;
+  padding: 5px 15px;
+  border-radius: 20px;
+  color: white;
+  cursor: pointer;
+  border-top-color: #2c3e50;
+}
+
+.seccion-destacada {
+  background: #3c4650;
+  color: white;
+  padding: 50px 20px 90px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.contenedor-destacado {
+  max-width: 1200px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+
+.contenido-principal {
+  text-align: left;
+  max-width: 500px;
+  margin-left: 50px;
+}
+
+.titulo-grande {
+  font-size: 45px;
+  color: white;
+  margin-bottom: 10px;
+}
+
+.descripcion-principal {
+  font-size: 16px;
+  color: white;
+  margin-bottom: 20px;
+}
+
+.texto-principal {
+  color: #bdc3c7;
+  font-size: 14px;
+  margin-bottom: 30px;
+}
+
+.boton-solicitud {
+  background: #3498db;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.seccion-destacada span {
+  color: #bdc3c7;
+  font-size: 14px;
+  margin: 0 10px;
+}
+
+.icono-proyectos {
+  height: 14px;
+  margin: 0 5px;
+  position: relative;
+  top: 4px;
+}
+
+.enlace-proyectos {
+  color: #bdc3c7;
+  text-decoration: underline;
+  font-size: 14px;
+}
+
+.imagen-principal {
+  width: 300px;
+  height: 500px;
+  background-image: url('../assets/img/iphone.png');
+  background-size: contain;
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+  top: 90px;
+}
+
+.seccion-clientes {
+  background: #ecf0f1;
+  padding: 20px;
+  text-align: center;
+}
+
+.contenedor-clientes {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+}
+
+.logo-cliente {
+  padding: 10px;
+  border-radius: 10px;
+  transition: transform 0.2s;
+}
+
+.logo-cliente:hover {
+  transform: scale(1.1);
+}
+
+.logo-cliente img {
+  width: 100px;
+  margin: 0 20px;
+}
+
+.seccion-productos {
+  max-width: 1200px;
+  margin: 60px auto;
+  text-align: center;
+}
+
+.contenedor-productos {
+  display: flex;
+  justify-content: space-around;
+}
+
+.item-producto {
+  width: 30%;
+  padding: 20px;
+}
+
+.icono-producto {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100px;
+  height: 100px;
+  border: 1px solid #bdc3c7;
+  border-radius: 50%;
+  margin: 0 auto 20px;
+}
+
+.icono-producto img {
+  width: 40px;
+  height: auto;
+}
+
+.titulo-producto {
+  font-size: 18px;
+  color: #7f8c8d;
+  margin-bottom: 10px;
+}
+
+.texto-producto {
+  color: #7f8c8d;
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+.enlace-info {
+  background: #3498db;
+  color: white;
+  padding: 10px 20px;
+  text-decoration: none;
+  border-radius: 5px;
+  font-size: 14px;
+}
+
+.seccion-galeria {
+  max-width: 1200px;
+  margin: 60px auto;
+  text-align: left;
+}
+
+.titulo-galeria {
+  font-size: 24px;
+  color: #7f8c8d; 
+  margin-bottom: 20px;
+  margin-left: 20px;
+}
+
+.icono-galeria {
+  height: 24px;
+  margin-right: 5px;
+  vertical-align: middle;
+}
+
+.galeria-imagenes {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.item-galeria {
+  width: 23%;
+  margin-bottom: 20px;
+}
+
+.item-galeria img {
+  width: 100%;
+  height: auto;
+}
+
+.seccion-blog {
+  max-width: 1200px;
+  margin: 60px auto;
+}
+
+.contenedor-blog {
+  display: flex;
+  justify-content: space-between;
+}
+
+.publicaciones-blog,
+.flujo-twitter {
+  width: 48%;
+}
+
+.titulo-blog {
+  font-size: 18px;
+  color: #50595a;
+  margin-bottom: 20px;
+}
+
+.icono-blog {
+  height: 18px;
+  margin-right: 5px;
+}
+
+.subtitulo-blog {
+  font-size: 24px;
+  color: #2c3e50;
+  margin-bottom: 10px;
+}
+
+.publicaciones-blog p {
+  color: #7f8c8d;
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.entrada-blog {
+  margin-bottom: 20px;
+}
+
+.entrada-blog img {
+  width: 43%;
+  height: auto;
+  margin-bottom: 10px;
+}
+
+.meta-blog {
+  align-items: center;
+}
+
+.fecha-blog {
+  color: #bdc3c7;
+  margin-bottom: 0;
+  position: relative;
+  bottom: 6px;
+}
+
+.enlace-blog {
+  color: #3498db;
+  text-decoration: none;
+  position: relative;
+  bottom: 30px;
+}
+
+.enlace-publicaciones-antiguas,
+.enlace-twitter {
+  color: #3498db;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.titulo-twitter {
+  font-size: 18px;
+  color: #50595a;
+  margin-bottom: 20px;
+}
+
+.icono-twitter {
+  height: 18px;
+  margin-right: 5px;
+}
+
+.item-tweet {
+  margin-bottom: 20px;
+}
+
+.item-tweet p {
+  color: #7f8c8d;
+  font-size: 14px;
+  margin-bottom: 5px;
+}
+
+.item-tweet p a {
+  color: #3498db;
+  text-decoration: none;
+}
+
+.usuario-twitter {
+  color: #50595a;
+  font-weight: bold;
+}
+
+.item-tweet .fecha-blog {
+  margin-bottom: 0;
+}
+
+.pie-pagina {
+  background: #fff;
+  padding: 20px;
+  text-align: center;
+  border-top: 1px solid #ecf0f1;
+}
+
+.contenedor-pie {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.texto-pie {
+  color: #7f8c8d;
+  font-size: 14px;
+}
+
+.redes-sociales a img {
+  width: 30px;
+  margin-left: 10px;
+}
+
+@media (max-width: 1279px) {
+  .contenedor-menu,
+  .contenedor-destacado,
+  .contenedor-clientes,
+  .contenedor-productos,
+  .contenedor-galeria,
+  .contenedor-blog,
+  .contenedor-pie {
+    max-width: 1000px;
+    padding: 0 20px;
+  }
+
+  .enlaces-principales a {
+    margin-left: 20px;
+  }
+
+  .enlace-blog {
+    font-size: 13px;
+    margin-left: 130px;
+    position: relative;
+    bottom: 52px;
+  }
+
+  .imagen-principal {
+    width: 400px;
+    height: 450px;
+  }
+
+  .contenido-principal {
+    max-width: 450px;
+    margin-left: 40px;
+  }
+
+  .logo-cliente img {
+    width: 45px;
+    margin: 0 70px;
+  }
+
+  .item-producto {
+    padding: 15px;
+  }
+
+  .item-galeria {
+    width: 24%;
+  }
+
+  .publicaciones-blog,
+  .flujo-twitter {
+    width: 49%;
+  }
+
+  .subtitulo-blog {
+    font-size: 20px;
+  }
+
+  .titulo-blog,
+  .titulo-twitter {
+    font-size: 16px;
+  }
+
+  .publicaciones-blog p,
+  .item-tweet p {
+    font-size: 13px;
+  }
+
+  .fecha-blog {
+    font-size: 11px;
+  }
+
+  .enlace-blog {
+    font-size: 13px;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 1278px) {
+  .contenedor-menu {
+    padding: 0 10px;
+  }
+
+  .enlace-blog {
+    font-size: 13px;
+    margin-left: 130px;
+    position: relative;
+    bottom: 52px;
+  }
+
+  .logo-principal img {
+    height: 30px;
+  }
+
+  .enlaces-principales a {
+    margin-left: 15px;
+    font-size: 13px;
+  }
+
+  .enlaces-principales a.enlace-destacado {
+    padding: 5px 12px;
+  }
+
+  .seccion-destacada {
+    padding: 30px 10px 70px;
+  }
+
+  .imagen-principal {
+    width: 250px;
+    height: 400px;
+    position: relative;
+    top: 125px;
+  }
+
+  .contenido-principal {
+    margin-left: 30px;
+    max-width: 400px;
+  }
+
+  .titulo-grande {
+    font-size: 40px;
+  }
+
+  .descripcion-principal {
+    font-size: 15px;
+  }
+
+  .texto-principal {
+    font-size: 13px;
+  }
+
+  .icono-proyectos {
+    height: 13px;
+  }
+
+  .contenedor-clientes {
+    justify-content: space-around;
+    flex-wrap: wrap;
+  }
+
+  .logo-cliente img {
+    width: 80px;
+    margin: 10px;
+  }
+
+  .seccion-productos {
+    margin: 40px auto;
+  }
+
+  .contenedor-productos {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .item-producto {
+    width: 80%;
+    padding: 15px;
+  }
+
+  .icono-producto {
+    width: 90px;
+    height: 90px;
+  }
+
+  .icono-producto img {
+    width: 35px;
+  }
+
+  .titulo-producto {
+    font-size: 17px;
+  }
+
+  .texto-producto {
+    font-size: 13px;
+  }
+
+  .titulo-galeria {
+    font-size: 22px;
+    margin-left: 15px;
+  }
+
+  .icono-galeria {
+    height: 22px;
+  }
+
+  .galeria-imagenes {
+    justify-content: space-around;
+  }
+
+  .item-galeria {
+    width: 45%;
+    margin-bottom: 15px;
+  }
+
+  .contenedor-blog {
+    flex-direction: column;
+  }
+
+  .publicaciones-blog,
+  .flujo-twitter {
+    width: 100%;
+    margin-bottom: 30px;
+  }
+
+  .entrada-blog img {
+    max-width: 100%;
+  }
+
+  .icono-blog,
+  .icono-twitter {
+    height: 17px;
+  }
+
+  .contenedor-pie {
+    padding: 0 10px;
+  }
+}
+
+@media (min-width: 352px) and (max-width: 767px) {
+  .contenedor-menu {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .enlaces-principales {
+    margin-top: 10px;
+    margin-left: 90px;
+  }
+
+  .enlaces-principales a {
+    margin-left: 0;
+    margin-right: 10px;
+    font-size: 12px;
+  }
+
+  .enlaces-principales a.enlace-destacado {
+    padding: 4px 12px;
+  }
+
+  .contenedor-destacado {
+    flex-direction: column-reverse;
+    align-items: center;
+  }
+
+  .imagen-principal {
+    width: 250px;
+    height: 400px;
+    position: relative;
+    top: 126px;
+  }
+
+  .contenido-principal {
+    margin-left: 0;
+    text-align: center;
+    max-width: 100%;
+  }
+
+  .titulo-grande {
+    font-size: 32px;
+  }
+
+  .descripcion-principal {
+    font-size: 14px;
+  }
+
+  .texto-principal {
+    font-size: 12px;
+  }
+
+  .boton-solicitud {
+    font-size: 12px;
+    padding: 8px 16px;
+  }
+
+  .icono-proyectos {
+    height: 12px;
+  }
+
+  .enlace-proyectos {
+    font-size: 10px;
+  }
+
+  .contenedor-clientes {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .logo-cliente img {
+    width: 60px;
+    margin: 10px;
+  }
+
+  .contenedor-productos {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .item-producto {
+    width: 80%;
+    padding: 10px;
+  }
+
+  .icono-producto {
+    width: 80px;
+    height: 80px;
+  }
+
+  .icono-producto img {
+    width: 30px;
+  }
+
+  .titulo-producto {
+    font-size: 16px;
+  }
+
+  .texto-producto {
+    font-size: 12px;
+  }
+
+  .enlace-info {
+    font-size: 12px;
+    padding: 8px 16px;
+  }
+
+  .titulo-galeria {
+    font-size: 20px;
+    margin-left: 10px;
+  }
+
+  .icono-galeria {
+    height: 20px;
+  }
+
+  .galeria-imagenes {
+    justify-content: center;
+  }
+
+  .item-galeria {
+    width: 80%;
+    margin-bottom: 10px;
+  }
+
+  .contenedor-blog {
+    flex-direction: column;
+  }
+
+  .publicaciones-blog,
+  .flujo-twitter {
+    width: 100%;
+    margin-bottom: 20px;
+  }
+
+  .titulo-blog,
+  .titulo-twitter {
+    font-size: 16px;
+  }
+
+  .icono-blog,
+  .icono-twitter {
+    height: 16px;
+  }
+
+  .subtitulo-blog {
+    font-size: 20px;
+  }
+
+  .publicaciones-blog p,
+  .item-tweet p {
+    font-size: 12px;
+  }
+
+  .fecha-blog {
+    font-size: 10px;
+  }
+
+  .enlace-publicaciones-antiguas,
+  .enlace-twitter {
+    font-size: 12px;
+  }
+
+  .enlace-blog {
+    font-size: 13px;
+    margin-left: 130px;
+    position: relative;
+    bottom: 52px;
+  }
+
+  .meta-blog {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .fecha-blog {
+    margin-right: 0;
+    margin-bottom: 5px;
+  }
+
+  .contenedor-pie {
+    flex-direction: column;
+  }
+
+  .redes-sociales {
+    margin-top: 10px;
+  }
+
+  .redes-sociales a img {
+    width: 25px;
+  }
+}
